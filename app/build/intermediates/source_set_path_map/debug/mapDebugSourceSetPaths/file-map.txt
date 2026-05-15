@@ -1,0 +1,61 @@
+com.arogyasahaya.app-jetified-emoji2-views-helper-1.2.0-0 C:\Users\admin\.gradle\caches\8.13\transforms\008a5bd1499989f63af2b935f12b6b83\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.arogyasahaya.app-recyclerview-1.1.0-1 C:\Users\admin\.gradle\caches\8.13\transforms\0251433fa0756edc4bb654e3baddba01\transformed\recyclerview-1.1.0\res
+com.arogyasahaya.app-jetified-viewpager2-1.0.0-2 C:\Users\admin\.gradle\caches\8.13\transforms\04ebc162d34c13d86ce5d0de66d57d8a\transformed\jetified-viewpager2-1.0.0\res
+com.arogyasahaya.app-sqlite-2.3.1-3 C:\Users\admin\.gradle\caches\8.13\transforms\0b9e2376c1c7d1b5cf714e1e1e261776\transformed\sqlite-2.3.1\res
+com.arogyasahaya.app-lifecycle-viewmodel-2.6.1-4 C:\Users\admin\.gradle\caches\8.13\transforms\0cfb233f7cdaeee09d889913a086ce6d\transformed\lifecycle-viewmodel-2.6.1\res
+com.arogyasahaya.app-navigation-ui-ktx-2.6.0-5 C:\Users\admin\.gradle\caches\8.13\transforms\0dd41f64a43640aef24d69925e05c5b3\transformed\navigation-ui-ktx-2.6.0\res
+com.arogyasahaya.app-jetified-lifecycle-runtime-ktx-2.6.1-6 C:\Users\admin\.gradle\caches\8.13\transforms\20f30ba365f1f934c02fdc52f71bf1d0\transformed\jetified-lifecycle-runtime-ktx-2.6.1\res
+com.arogyasahaya.app-jetified-savedstate-1.2.1-7 C:\Users\admin\.gradle\caches\8.13\transforms\2263fc26a94594708570b3858ba5027e\transformed\jetified-savedstate-1.2.1\res
+com.arogyasahaya.app-slidingpanelayout-1.2.0-8 C:\Users\admin\.gradle\caches\8.13\transforms\24d5baa606261f28696f8482c0f66217\transformed\slidingpanelayout-1.2.0\res
+com.arogyasahaya.app-jetified-activity-1.7.2-9 C:\Users\admin\.gradle\caches\8.13\transforms\25ed05dfe20b0911e10bd339392519b4\transformed\jetified-activity-1.7.2\res
+com.arogyasahaya.app-navigation-ui-2.6.0-10 C:\Users\admin\.gradle\caches\8.13\transforms\278f3981cc6a93716e7fb4bb47a5f9b4\transformed\navigation-ui-2.6.0\res
+com.arogyasahaya.app-jetified-activity-ktx-1.7.2-11 C:\Users\admin\.gradle\caches\8.13\transforms\2f27b0151aa2b327856d238f563c6369\transformed\jetified-activity-ktx-1.7.2\res
+com.arogyasahaya.app-jetified-savedstate-ktx-1.2.1-12 C:\Users\admin\.gradle\caches\8.13\transforms\34a0bffe090546b009e716628daff459\transformed\jetified-savedstate-ktx-1.2.1\res
+com.arogyasahaya.app-jetified-hilt-work-1.0.0-13 C:\Users\admin\.gradle\caches\8.13\transforms\36f540e033534ec9c073fbb29a82bf34\transformed\jetified-hilt-work-1.0.0\res
+com.arogyasahaya.app-jetified-emoji2-1.2.0-14 C:\Users\admin\.gradle\caches\8.13\transforms\43d47139b9ff79ca2b2655cbb90b9141\transformed\jetified-emoji2-1.2.0\res
+com.arogyasahaya.app-core-1.10.1-15 C:\Users\admin\.gradle\caches\8.13\transforms\467b5fc55f6dac38b478f10c9e75ae6a\transformed\core-1.10.1\res
+com.arogyasahaya.app-jetified-annotation-experimental-1.3.1-16 C:\Users\admin\.gradle\caches\8.13\transforms\4e7dfe9dbf0e0a96d8d7e502fdeaf3fb\transformed\jetified-annotation-experimental-1.3.1\res
+com.arogyasahaya.app-cardview-1.0.0-17 C:\Users\admin\.gradle\caches\8.13\transforms\51d2cdadcdf23efdb36a7e2327f2abc8\transformed\cardview-1.0.0\res
+com.arogyasahaya.app-room-runtime-2.5.2-18 C:\Users\admin\.gradle\caches\8.13\transforms\548065b3ab9aad84ea52bb60b15eb12d\transformed\room-runtime-2.5.2\res
+com.arogyasahaya.app-jetified-appcompat-resources-1.6.1-19 C:\Users\admin\.gradle\caches\8.13\transforms\54c027a42dc2f833112f5cb20bf9be3f\transformed\jetified-appcompat-resources-1.6.1\res
+com.arogyasahaya.app-jetified-lifecycle-livedata-core-ktx-2.6.1-20 C:\Users\admin\.gradle\caches\8.13\transforms\56acff9e6c831e1b61e833c5f61647dc\transformed\jetified-lifecycle-livedata-core-ktx-2.6.1\res
+com.arogyasahaya.app-jetified-core-ktx-1.10.1-21 C:\Users\admin\.gradle\caches\8.13\transforms\5b08029603c19366f73c5f395c262ebf\transformed\jetified-core-ktx-1.10.1\res
+com.arogyasahaya.app-lifecycle-livedata-core-2.6.1-22 C:\Users\admin\.gradle\caches\8.13\transforms\5fc0224f37290a665ce8702561a1e04f\transformed\lifecycle-livedata-core-2.6.1\res
+com.arogyasahaya.app-navigation-common-ktx-2.6.0-23 C:\Users\admin\.gradle\caches\8.13\transforms\6026ef4efe7ffcdd82fb32ed493403f0\transformed\navigation-common-ktx-2.6.0\res
+com.arogyasahaya.app-fragment-1.6.1-24 C:\Users\admin\.gradle\caches\8.13\transforms\64350f9187be7a957be5ae0e3f0fea50\transformed\fragment-1.6.1\res
+com.arogyasahaya.app-jetified-lifecycle-livedata-ktx-2.6.1-25 C:\Users\admin\.gradle\caches\8.13\transforms\6d07e00927f8ea66424372901143acda\transformed\jetified-lifecycle-livedata-ktx-2.6.1\res
+com.arogyasahaya.app-jetified-startup-runtime-1.1.1-26 C:\Users\admin\.gradle\caches\8.13\transforms\6d4d3291e88e7453373980fe33448221\transformed\jetified-startup-runtime-1.1.1\res
+com.arogyasahaya.app-navigation-fragment-ktx-2.6.0-27 C:\Users\admin\.gradle\caches\8.13\transforms\6f8bc6f2e7f0cf82a35e296d1ff80022\transformed\navigation-fragment-ktx-2.6.0\res
+com.arogyasahaya.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-28 C:\Users\admin\.gradle\caches\8.13\transforms\76de28fd7b38e15c4949e0d70046ac58\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\res
+com.arogyasahaya.app-transition-1.4.1-29 C:\Users\admin\.gradle\caches\8.13\transforms\779c790a12ab40291ce7de924a9a6b1c\transformed\transition-1.4.1\res
+com.arogyasahaya.app-lifecycle-runtime-2.6.1-30 C:\Users\admin\.gradle\caches\8.13\transforms\810f00ba389b774caa48439b56833830\transformed\lifecycle-runtime-2.6.1\res
+com.arogyasahaya.app-jetified-room-ktx-2.5.2-31 C:\Users\admin\.gradle\caches\8.13\transforms\875f3a937e05545f64db86193f722b91\transformed\jetified-room-ktx-2.5.2\res
+com.arogyasahaya.app-sqlite-framework-2.3.1-32 C:\Users\admin\.gradle\caches\8.13\transforms\8ac7f8e6336f4ca3ce6f93925d6831b3\transformed\sqlite-framework-2.3.1\res
+com.arogyasahaya.app-constraintlayout-2.1.4-33 C:\Users\admin\.gradle\caches\8.13\transforms\8c54d5e06b394ac67effd479898954f3\transformed\constraintlayout-2.1.4\res
+com.arogyasahaya.app-navigation-runtime-ktx-2.6.0-34 C:\Users\admin\.gradle\caches\8.13\transforms\8e4a8cb7849bab3e69b05b0abcc92dc4\transformed\navigation-runtime-ktx-2.6.0\res
+com.arogyasahaya.app-core-runtime-2.2.0-35 C:\Users\admin\.gradle\caches\8.13\transforms\90570b204c3e1d7263a3e621228737ce\transformed\core-runtime-2.2.0\res
+com.arogyasahaya.app-jetified-core-splashscreen-1.0.1-36 C:\Users\admin\.gradle\caches\8.13\transforms\9760596f63394be21e13fa58c876c567\transformed\jetified-core-splashscreen-1.0.1\res
+com.arogyasahaya.app-drawerlayout-1.1.1-37 C:\Users\admin\.gradle\caches\8.13\transforms\9ffcbd13b3edf19a92dc078a4f87b8a9\transformed\drawerlayout-1.1.1\res
+com.arogyasahaya.app-lifecycle-livedata-2.6.1-38 C:\Users\admin\.gradle\caches\8.13\transforms\b273f5129f4f23f3a7c6a835c817679e\transformed\lifecycle-livedata-2.6.1\res
+com.arogyasahaya.app-material-1.9.0-39 C:\Users\admin\.gradle\caches\8.13\transforms\b4391b271e1afb9e61cd463adb159a74\transformed\material-1.9.0\res
+com.arogyasahaya.app-jetified-profileinstaller-1.3.0-40 C:\Users\admin\.gradle\caches\8.13\transforms\b7207c92870b3de17ef4647714a44f77\transformed\jetified-profileinstaller-1.3.0\res
+com.arogyasahaya.app-work-runtime-2.8.1-41 C:\Users\admin\.gradle\caches\8.13\transforms\b79a67127385c5ce904364255435a993\transformed\work-runtime-2.8.1\res
+com.arogyasahaya.app-navigation-common-2.6.0-42 C:\Users\admin\.gradle\caches\8.13\transforms\bd6ea600722029c007cb65e81be40253\transformed\navigation-common-2.6.0\res
+com.arogyasahaya.app-navigation-fragment-2.6.0-43 C:\Users\admin\.gradle\caches\8.13\transforms\c0ecf65d527e2e84603c6ec2b6a20384\transformed\navigation-fragment-2.6.0\res
+com.arogyasahaya.app-jetified-lifecycle-viewmodel-ktx-2.6.1-44 C:\Users\admin\.gradle\caches\8.13\transforms\c144fd7d38ae7d672f8abc1f8525e3db\transformed\jetified-lifecycle-viewmodel-ktx-2.6.1\res
+com.arogyasahaya.app-appcompat-1.6.1-45 C:\Users\admin\.gradle\caches\8.13\transforms\c57504506c3b1e222af916f5fc69048a\transformed\appcompat-1.6.1\res
+com.arogyasahaya.app-coordinatorlayout-1.1.0-46 C:\Users\admin\.gradle\caches\8.13\transforms\cb2017259b8200d08426fea9ec57ae63\transformed\coordinatorlayout-1.1.0\res
+com.arogyasahaya.app-jetified-window-1.0.0-47 C:\Users\admin\.gradle\caches\8.13\transforms\d1bfc0b9f7c65cf5b612fb4b8bb25f83\transformed\jetified-window-1.0.0\res
+com.arogyasahaya.app-jetified-fragment-ktx-1.6.1-48 C:\Users\admin\.gradle\caches\8.13\transforms\dc310170bd0f15da156d0977aed12d9f\transformed\jetified-fragment-ktx-1.6.1\res
+com.arogyasahaya.app-navigation-runtime-2.6.0-49 C:\Users\admin\.gradle\caches\8.13\transforms\e0be75d2ba781cfa1fb1acefe24f7e19\transformed\navigation-runtime-2.6.0\res
+com.arogyasahaya.app-jetified-lifecycle-service-2.6.1-50 C:\Users\admin\.gradle\caches\8.13\transforms\e25b7def93070e719f3fc6a41be345d7\transformed\jetified-lifecycle-service-2.6.1\res
+com.arogyasahaya.app-work-runtime-ktx-2.8.1-51 C:\Users\admin\.gradle\caches\8.13\transforms\e39d3223e3d845812ca5db2529138afd\transformed\work-runtime-ktx-2.8.1\res
+com.arogyasahaya.app-jetified-lifecycle-process-2.6.1-52 C:\Users\admin\.gradle\caches\8.13\transforms\f313ad8c93a7e8ba43f823f83a7b733c\transformed\jetified-lifecycle-process-2.6.1\res
+com.arogyasahaya.app-pngs-53 C:\Users\admin\medical android app\ArogyaSahaya-master\ArogyaSahaya-master\app\build\generated\res\pngs\debug
+com.arogyasahaya.app-resValues-54 C:\Users\admin\medical android app\ArogyaSahaya-master\ArogyaSahaya-master\app\build\generated\res\resValues\debug
+com.arogyasahaya.app-updated_navigation_xml-55 C:\Users\admin\medical android app\ArogyaSahaya-master\ArogyaSahaya-master\app\build\generated\updated_navigation_xml\debug
+com.arogyasahaya.app-packageDebugResources-56 C:\Users\admin\medical android app\ArogyaSahaya-master\ArogyaSahaya-master\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.arogyasahaya.app-packageDebugResources-57 C:\Users\admin\medical android app\ArogyaSahaya-master\ArogyaSahaya-master\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.arogyasahaya.app-debug-58 C:\Users\admin\medical android app\ArogyaSahaya-master\ArogyaSahaya-master\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.arogyasahaya.app-debug-59 C:\Users\admin\medical android app\ArogyaSahaya-master\ArogyaSahaya-master\app\src\debug\res
+com.arogyasahaya.app-main-60 C:\Users\admin\medical android app\ArogyaSahaya-master\ArogyaSahaya-master\app\src\main\res

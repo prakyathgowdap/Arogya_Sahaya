@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="blood_group_options">
+        <item>Unknown</item>
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>O+</item>
+        <item>O-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+    </string-array>
+    <string-array name="gender_options">
+        <item>Select Gender</item>
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+        <item>Prefer not to say</item>
+    </string-array>
+    <color name="background_primary">#FFFFFF</color>
+    <color name="background_secondary">#F5F5F5</color>
+    <color name="black">#000000</color>
+    <color name="grey_light">#E0E0E0</color>
+    <color name="grey_medium">#9E9E9E</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="sos_red">#C62828</color>
+    <color name="sos_red_dark">#B71C1C</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+    <color name="vital_green">#2E7D32</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="app_name">Arogya Sahaya</string>
+    <string name="app_tagline">Your Digital Health Companion</string>
+    <string name="asha_connect_title">ASHA Connect</string>
+    <string name="chart_no_data">Log vitals for 7 days to see your trend graph</string>
+    <string name="greeting_format">Namaste, %1$s!</string>
+    <string name="no_asha_events">No upcoming events</string>
+    <string name="no_medicines">No medicines added yet. Tap + to add your first medicine.</string>
+    <string name="notif_action_skip">Skip</string>
+    <string name="notif_action_taken">✓ Taken</string>
+    <string name="notif_medicine_body">%1$s — %2$s. Tap to mark as Taken.</string>
+    <string name="notif_medicine_title">Time for your %1$s medicine</string>
+    <string name="sos_button_label">SOS\nCall for Help</string>
+    <string name="vital_log_title">Vital Log</string>
+    <string name="welcome_subtitle">Your personal health companion for medicine reminders and vital tracking.</string>
+    <string name="welcome_title">Welcome to Arogya Sahaya</string>
+    <style name="BottomNavTextActive">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="BottomNavTextInactive">
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="CardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+    <style name="Theme.ArogyaSahaya" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/primary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        
+        <item name="android:textSize">18sp</item>
+        <item name="android:windowBackground">@color/background_primary</item>
+    </style>
+    <style name="Theme.ArogyaSahaya.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.ArogyaSahaya</item>
+    </style>
+</resources>
